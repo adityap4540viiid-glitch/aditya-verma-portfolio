@@ -89,6 +89,8 @@
     .contact-item strong { overflow-wrap:anywhere; }
     footer { padding:28px 0 38px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem; }
     footer .foot { display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap; }
+    footer .social-links { display:flex;gap:16px; }
+    footer .social-links a:hover { color:var(--text); }
     .reveal { opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease; }
     .reveal.visible { opacity:1;transform:translateY(0); }
     @media (max-width:800px) {
@@ -200,16 +202,16 @@
       <section id="contact">
         <div class="section-head reveal"><div class="eyebrow">06 / Contact</div><h2>Let’s start a conversation.</h2><p>Have an opportunity, project idea, or a reason to connect? I’d be glad to hear from you.</p></div>
         <div class="contact-grid reveal">
-          <div class="contact-item"><small>Email</small><strong> Add your email address</strong></div>
-          <div class="contact-item"><small>LinkedIn</small><strong> Add your LinkedIn profile</strong></div>
-          <div class="contact-item"><small>GitHub</small><strong> Add your GitHub profile</strong></div>
+          <a class="contact-item" href="mailto:aditya.p4540.viiid@gmail.com" aria-label="Email Aditya Verma"><small>Email</small><strong>aditya.p4540.viiid@gmail.com</strong></a>
+          <a class="contact-item" href="https://www.linkedin.com/in/aditya-verma-6ab466352" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><small>LinkedIn</small><strong>linkedin.com/in/aditya-verma-6ab466352</strong></a>
+          <a class="contact-item" href="https://github.com/adityap4540viiid-glitch" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><small>GitHub</small><strong>github.com/adityap4540viiid-glitch</strong></a>
           <div class="contact-item"><small>Location</small><strong> India</strong></div>
         </div>
       </section>
     </div>
   </main>
 
-  <footer><div class="wrap foot"><span>© <span id="year"></span> Aditya Verma. All rights reserved.</span><span>Designed with curiosity & code.</span></div></footer>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> Aditya Verma. All rights reserved.</span><span>Designed with curiosity & code.</span><div class="social-links" aria-label="Social links"><a href="mailto:aditya.p4540.viiid@gmail.com">Email</a><a href="https://www.linkedin.com/in/aditya-verma-6ab466352" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/adityap4540viiid-glitch" target="_blank" rel="noopener noreferrer">GitHub</a></div></div></footer>
   <script>
     const menu = document.getElementById('menu');
     const nav = document.getElementById('nav');
